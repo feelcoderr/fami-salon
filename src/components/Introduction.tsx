@@ -12,11 +12,11 @@ import {
   Clock,
 } from "lucide-react";
 
-const salonCulturePhoto = {
-  src: "/images/fami-team-salon.jpg",
-  alt: "Fami Hair and Beauty Salon welcoming culture and team celebration",
-  caption: "A welcoming, joyful, and creative salon atmosphere for all clients",
-  label: "Salon Culture",
+const aboutMainPhoto = {
+  src: "/images/fami-founder-specialist.jpg",
+  alt: "Fami Hair & Beauty Salon founder Farzana and specialist team",
+  caption: "Our founder & clinical specialist team — experts in advanced beauty & aesthetics",
+  label: "Our Team",
 };
 
 interface TreatmentItem {
@@ -70,15 +70,15 @@ export default function Introduction() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
           {/* Left Column (5 cols): Authentic Visual & Salon Standards */}
           <div className="lg:col-span-5 space-y-6">
-            {/* Salon Atmosphere Photo Frame */}
+            {/* Main Team Photo */}
             <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-slate-50 group">
-              <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full">
+              <div className="relative aspect-[3/4] sm:aspect-[2/3] w-full">
                 <Image
-                  src={salonCulturePhoto.src}
-                  alt={salonCulturePhoto.alt}
+                  src={aboutMainPhoto.src}
+                  alt={aboutMainPhoto.alt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover transition-all duration-500"
+                  className="object-cover object-top transition-all duration-500"
                   priority
                 />
               </div>
@@ -86,10 +86,10 @@ export default function Introduction() {
               {/* Photo Caption Overlay */}
               <div className="p-3.5 bg-slate-900/90 text-white text-xs flex items-center justify-between border-t border-white/10">
                 <span className="truncate pr-2 font-medium">
-                  {salonCulturePhoto.caption}
+                  {aboutMainPhoto.caption}
                 </span>
                 <span className="text-[10px] text-pink-300 font-bold uppercase shrink-0">
-                  {salonCulturePhoto.label}
+                  {aboutMainPhoto.label}
                 </span>
               </div>
             </div>

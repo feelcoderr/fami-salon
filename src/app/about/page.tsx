@@ -104,9 +104,9 @@ export default function AboutPage() {
               {/* Left Column: Full Authentic Team Imagery */}
               <div className="lg:col-span-5 space-y-6">
                 <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-slate-200 shadow-lg">
-                  <Image
-                    src="/images/fami-team-candid.jpg"
-                    alt="Fami Hair and Beauty Salon team smiling together"
+                                  <Image
+                    src="/images/fami-salon-action.jpg"
+                    alt="Fami Hair and Beauty Salon specialists styling a client's hair"
                     fill
                     sizes="(max-width: 1024px) 100vw, 40vw"
                     className="object-cover"
@@ -125,20 +125,20 @@ export default function AboutPage() {
                 <div className="grid grid-cols-2 gap-4">
                   <div className="relative aspect-[4/3] rounded-xl overflow-hidden border border-slate-200 shadow-sm">
                     <Image
-                      src="/images/fami-team-studio.png"
-                      alt="Fami Salon staff official portrait"
+                      src="/images/fami-founder-specialist.jpg"
+                      alt="Fami Salon founder Farzana with clinical specialist"
                       fill
                       sizes="25vw"
-                      className="object-cover"
+                      className="object-cover object-top"
                     />
                   </div>
                   <div className="relative aspect-[4/3] rounded-xl overflow-hidden border border-slate-200 shadow-sm">
                     <Image
-                      src="/images/fami-team-salon.jpg"
-                      alt="Fami Salon welcoming culture"
+                      src="/images/fami-team-purple.jpg"
+                      alt="Fami Hair and Beauty Salon team in purple uniforms"
                       fill
                       sizes="25vw"
-                      className="object-cover"
+                      className="object-cover object-top"
                     />
                   </div>
                 </div>
