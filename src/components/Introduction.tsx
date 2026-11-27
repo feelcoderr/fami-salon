@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
 import {
   CheckCircle2,
@@ -12,12 +13,31 @@ import {
   Clock,
 } from "lucide-react";
 
-const aboutMainPhoto = {
-  src: "/images/fami-founder-specialist.jpg",
-  alt: "Fami Hair & Beauty Salon founder Farzana and specialist team",
-  caption: "Our founder & clinical specialist team — experts in advanced beauty & aesthetics",
-  label: "Our Team",
-};
+const teamPhotos = [
+  {
+    id: "candid",
+    label: "Team Collaboration",
+    src: "/images/fami-team-candid.jpg",
+    alt: "Fami Hair and Beauty Salon team smiling and consulting together",
+    caption: "Our caring team of passionate stylists and beauty therapists",
+  },
+  {
+    id: "studio",
+    label: "Official Specialists",
+    src: "/images/fami-team-studio.png",
+    alt: "Fami Hair & Beauty Salon certified professional team",
+    caption:
+      "Fully qualified experts in hair, makeup, henna & advanced aesthetics",
+  },
+  {
+    id: "celebration",
+    label: "Salon Culture",
+    src: "/images/fami-team-salon.jpg",
+    alt: "Fami Hair and Beauty Salon festive celebration and creative artistry",
+    caption:
+      "A welcoming, joyful, and creative salon atmosphere for all clients",
+  },
+];
 
 interface TreatmentItem {
   name: string;
@@ -45,6 +65,8 @@ const highlightedTreatments: TreatmentItem[] = [
 ];
 
 export default function Introduction() {
+  const [activePhoto, setActivePhoto] = useState(0);
+
   return (
     <section
       id="about"
@@ -66,19 +88,19 @@ export default function Introduction() {
           </p>
         </div>
 
-        {/* Main Grid: Authentic Visual Showcase + Official Story */}
+        {/* Main Grid: Visual Team Showcase + Official Story */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-          {/* Left Column (5 cols): Authentic Visual & Salon Standards */}
+          {/* Left Column (5 cols): Authentic Team Showcase */}
           <div className="lg:col-span-5 space-y-6">
-            {/* Main Team Photo */}
+            {/* Interactive Photo Frame */}
             <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-slate-50 group">
-              <div className="relative aspect-[3/4] sm:aspect-[2/3] w-full">
+              <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full">
                 <Image
-                  src={aboutMainPhoto.src}
-                  alt={aboutMainPhoto.alt}
+                  src={teamPhotos[activePhoto].src}
+                  alt={teamPhotos[activePhoto].alt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover object-top transition-all duration-500"
+                  className="object-cover transition-all duration-500"
                   priority
                 />
               </div>
@@ -86,29 +108,53 @@ export default function Introduction() {
               {/* Photo Caption Overlay */}
               <div className="p-3.5 bg-slate-900/90 text-white text-xs flex items-center justify-between border-t border-white/10">
                 <span className="truncate pr-2 font-medium">
-                  {aboutMainPhoto.caption}
+                  {teamPhotos[activePhoto].caption}
                 </span>
                 <span className="text-[10px] text-pink-300 font-bold uppercase shrink-0">
-                  {aboutMainPhoto.label}
+                  {activePhoto + 1} / {teamPhotos.length}
                 </span>
               </div>
             </div>
 
-            {/* Salon Experience & Operating Standards */}
-            <div className="p-5 rounded-2xl bg-[#f0f2fa] border border-[#c5cae9] space-y-3 shadow-xs">
-              <div className="flex items-center gap-2 text-xs font-bold text-[#1a237e] uppercase tracking-wider">
-                <Sparkles className="w-4 h-4 text-[#d81b60]" />
-                <span>Salon Experience &amp; Standards</span>
+            {/* Photo Selector Switcher */}
+            <div className="grid grid-cols-3 gap-2">
+              {teamPhotos.map((photo, idx) => (
+                <button
+                  key={photo.id}
+                  type="button"
+                  onClick={() => setActivePhoto(idx)}
+                  className={`px-2.5 py-2 rounded-lg text-xs font-semibold text-center transition-all cursor-pointer border ${
+                    activePhoto === idx
+                      ? "bg-[#1a237e] text-white border-[#1a237e] shadow-sm"
+                      : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
+                  }`}
+                >
+                  {photo.label}
+                </button>
+              ))}
+            </div>
+
+            {/* Founder Card Spotlight */}
+            <div className="p-4 sm:p-5 rounded-2xl bg-[#f0f2fa] border border-[#c5cae9] flex items-center gap-4 shadow-sm">
+              <div className="relative w-16 h-20 sm:w-20 sm:h-24 rounded-xl overflow-hidden border-2 border-[#1a237e] shrink-0 shadow">
+                <Image
+                  src="/images/fami-founder.jpg"
+                  alt="Farzana (Fami) - Founder & Lead Aesthetician"
+                  fill
+                  className="object-cover object-top"
+                />
               </div>
-              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                Enjoy a welcoming, relaxing, and comfortable environment dedicated to your personalized beauty care, with medical-grade hygiene and sterilized instruments.
-              </p>
-              <div className="pt-2 border-t border-slate-200/80 flex items-center justify-between text-xs text-slate-600">
-                <span className="font-semibold text-[#1a237e] flex items-center gap-1.5">
-                  <Clock className="w-3.5 h-3.5 text-[#1a237e]" />
-                  Mon – Sat: 10:00 AM – 7:00 PM
-                </span>
-                <span className="text-[#d81b60] font-bold">Sunday: Closed</span>
+              <div className="space-y-1">
+                <div className="inline-block px-2 py-0.5 rounded bg-white text-[#d81b60] text-[10px] font-bold uppercase tracking-wider border border-[#f8bbd0]">
+                  Founder &amp; Master Aesthetician
+                </div>
+                <h4 className="font-heading text-base sm:text-lg font-bold text-[#1a237e] leading-tight">
+                  Farzana (Fami)
+                </h4>
+                <p className="text-xs text-slate-600 leading-snug">
+                  15+ years passionate experience dedicated to bespoke bridal
+                  glam, hair artistry, and clinical aesthetics.
+                </p>
               </div>
             </div>
 
@@ -137,6 +183,26 @@ export default function Introduction() {
                 </div>
               </div>
             </div>
+
+            {/* Operating Hours */}
+            <div className="p-5 rounded-2xl bg-[#f0f2fa] border border-[#c5cae9] space-y-3 shadow-xs">
+              <div className="flex items-center gap-2 text-xs font-bold text-[#1a237e] uppercase tracking-wider">
+                <Sparkles className="w-4 h-4 text-[#d81b60]" />
+                <span>Salon Experience &amp; Standards</span>
+              </div>
+              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                Enjoy a welcoming, relaxing, and comfortable environment
+                dedicated to your personalized beauty care, with medical-grade
+                hygiene and sterilized instruments.
+              </p>
+              <div className="pt-2 border-t border-slate-200/80 flex items-center justify-between text-xs text-slate-600">
+                <span className="font-semibold text-[#1a237e] flex items-center gap-1.5">
+                  <Clock className="w-3.5 h-3.5 text-[#1a237e]" />
+                  Mon – Sat: 10:00 AM – 7:00 PM
+                </span>
+                <span className="text-[#d81b60] font-bold">Sunday: Closed</span>
+              </div>
+            </div>
           </div>
 
           {/* Right Column (7 cols): Full Official About Story */}
@@ -148,7 +214,7 @@ export default function Introduction() {
                 <span className="text-[#1a237e] font-bold">
                   Fami Hair &amp; Beauty Salon
                 </span>
-                , we believe that beauty is more than just appearance it’s about
+                , we believe that beauty is more than just appearance it's about
                 confidence, self-care, and feeling your very best.
               </p>
             </div>
@@ -188,7 +254,7 @@ export default function Introduction() {
               <div className="p-5 rounded-xl bg-[#f0f2fa] border-l-4 border-[#1a237e] text-slate-900 shadow-xs">
                 <p className="italic font-medium text-sm sm:text-base leading-relaxed text-[#0d1242]">
                   &ldquo;We believe every client deserves to feel valued,
-                  listened to, and cared for. That’s why we focus on attention
+                  listened to, and cared for. That's why we focus on attention
                   to detail, a personal approach, and creating an experience
                   that leaves you feeling refreshed, confident, and
                   radiant.&rdquo;
@@ -197,7 +263,7 @@ export default function Introduction() {
 
               <p>
                 At Fami Hair &amp; Beauty Salon, your beauty journey is
-                important to us. Whether you’re visiting for a fresh new
+                important to us. Whether you're visiting for a fresh new
                 hairstyle, bridal make-up for your special day, beautiful
                 occasion make-up, intricate henna designs, perfectly shaped
                 eyebrows, smooth skin through hair removal, or rejuvenating
@@ -260,7 +326,7 @@ export default function Introduction() {
               </div>
             </div>
 
-            {/* Call to Actions — Strictly Solid colors */}
+            {/* Call to Actions */}
             <div className="pt-4 flex flex-wrap items-center gap-4">
               <a
                 href="#contact"
