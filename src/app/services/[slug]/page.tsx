@@ -143,11 +143,11 @@ export default async function ServiceDetailPage({ params }: Props) {
                       <span>Book Online Now</span>
                     </Link>
                     <a
-                      href="tel:+447788638004"
+                      href="tel:+442085181688"
                       className="flex items-center justify-center gap-2 w-full py-3 bg-white hover:bg-slate-100 text-[#1a237e] text-xs font-semibold rounded-lg transition-colors cursor-pointer"
                     >
                       <Phone className="w-4 h-4" />
-                      <span>Call +44 7788 638004</span>
+                      <span>Call +44 020 85181688</span>
                     </a>
                   </div>
                 </div>

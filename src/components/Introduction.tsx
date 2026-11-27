@@ -17,7 +17,7 @@ const teamPhotos = [
   {
     id: "collaboration",
     label: "Team Collaboration",
-    src: "/images/fami-team-purple.jpg",
+    src: "/images/fami-team-collaboration.jpg",
     alt: "Fami Hair and Beauty Salon specialists smiling and collaborating together",
     caption: "Our caring team of stylists and therapists working in harmony",
   },
@@ -31,10 +31,10 @@ const teamPhotos = [
   {
     id: "specialists",
     label: "Official Specialists",
-    src: "/images/fami-team-collaboration.jpg",
-    alt: "Fami Hair & Beauty Salon certified specialist team in uniform",
+    src: "/images/fami-founder-specialist.jpg",
+    alt: "Fami Hair & Beauty Salon founder and certified specialist",
     caption:
-      "Fully qualified experts in hair, makeup, henna & advanced aesthetics",
+      "Dedicated leadership and certified specialists in hair, makeup & aesthetics",
   },
 ];
 

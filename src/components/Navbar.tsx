@@ -47,11 +47,11 @@ export default function Navbar() {
             <span className="sm:hidden">Mon – Sat: 10:00 AM – 7:00 PM</span>
           </div>
           <a
-            href="tel:+447788638004"
+            href="tel:+442085181688"
             className="flex items-center gap-2 font-medium hover:text-pink-200 transition-colors cursor-pointer"
           >
             <Phone className="w-3.5 h-3.5 text-pink-300" />
-            <span>Call: +44 7788 638004</span>
+            <span>Call: +44 020 85181688</span>
           </a>
         </div>
       </div>

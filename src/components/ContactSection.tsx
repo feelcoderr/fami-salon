@@ -84,10 +84,10 @@ export default function ContactSection() {
                   <div>
                     <h4 className="font-bold text-slate-900">Phone Consultation</h4>
                     <a
-                      href="tel:+447788638004"
+                      href="tel:+442085181688"
                       className="text-slate-600 hover:text-[#1a237e] font-medium text-xs sm:text-sm mt-0.5 block transition-colors cursor-pointer"
                     >
-                      +44 7788 638004
+                      +44 020 85181688
                     </a>
                   </div>
                 </div>
@@ -125,7 +125,7 @@ export default function ContactSection() {
               {/* Instant WhatsApp Quick Action */}
               <div className="pt-4 border-t border-slate-100">
                 <a
-                  href="https://wa.me/447788638004?text=Hello%20Fami%20Hair%20%26%20Beauty%20Salon,%20I%20would%20like%20to%20enquire%20about%20booking%20an%20appointment."
+                  href="https://wa.me/442085181688?text=Hello%20Fami%20Hair%20%26%20Beauty%20Salon,%20I%20would%20like%20to%20enquire%20about%20booking%20an%20appointment."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2.5 w-full py-3 bg-[#1a237e] hover:bg-[#121858] text-white text-sm font-semibold rounded-lg transition-colors cursor-pointer"
