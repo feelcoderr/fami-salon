@@ -247,11 +247,12 @@ export default function AboutPage() {
             <div className="max-w-4xl mx-auto bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-10">
               <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
                 <div className="md:col-span-4 flex justify-center">
-                  <div className="relative w-48 h-64 rounded-2xl overflow-hidden border-4 border-[#1a237e] shadow-lg shrink-0">
+                  <div className="relative w-52 h-72 rounded-2xl overflow-hidden border-4 border-[#1a237e] shadow-lg shrink-0">
                     <Image
-                      src="/images/fami-founder.jpg"
-                      alt="Farzana (Fami) - Founder & Lead Aesthetician"
+                      src="/images/fami-founder-specialist.jpg"
+                      alt="Farzana (Fami) - Founder & Master Aesthetician with Fami Salon specialist"
                       fill
+                      sizes="208px"
                       className="object-cover object-top"
                     />
                   </div>

@@ -15,27 +15,27 @@ import {
 
 const teamPhotos = [
   {
-    id: "candid",
+    id: "collaboration",
     label: "Team Collaboration",
-    src: "/images/fami-team-candid.jpg",
-    alt: "Fami Hair and Beauty Salon team smiling and consulting together",
-    caption: "Our caring team of passionate stylists and beauty therapists",
+    src: "/images/fami-team-collaboration.jpg",
+    alt: "Fami Hair and Beauty Salon specialists smiling and collaborating together",
+    caption: "Our caring team of stylists and therapists working in harmony",
   },
   {
-    id: "studio",
+    id: "action",
+    label: "Salon in Action",
+    src: "/images/fami-salon-action.jpg",
+    alt: "Fami Hair and Beauty Salon specialists styling a client's hair",
+    caption:
+      "Hands-on hair artistry and personalised care inside our salon",
+  },
+  {
+    id: "specialists",
     label: "Official Specialists",
-    src: "/images/fami-team-studio.png",
-    alt: "Fami Hair & Beauty Salon certified professional team",
+    src: "/images/fami-team-purple.jpg",
+    alt: "Fami Hair & Beauty Salon certified specialist team in uniform",
     caption:
       "Fully qualified experts in hair, makeup, henna & advanced aesthetics",
-  },
-  {
-    id: "celebration",
-    label: "Salon Culture",
-    src: "/images/fami-team-salon.jpg",
-    alt: "Fami Hair and Beauty Salon festive celebration and creative artistry",
-    caption:
-      "A welcoming, joyful, and creative salon atmosphere for all clients",
   },
 ];
 
@@ -94,13 +94,13 @@ export default function Introduction() {
           <div className="lg:col-span-5 space-y-6">
             {/* Interactive Photo Frame */}
             <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-slate-50 group">
-              <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full">
+              <div className="relative aspect-[4/3] w-full">
                 <Image
                   src={teamPhotos[activePhoto].src}
                   alt={teamPhotos[activePhoto].alt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover transition-all duration-500"
+                  className="object-cover object-top transition-all duration-500"
                   priority
                 />
               </div>
@@ -132,30 +132,6 @@ export default function Introduction() {
                   {photo.label}
                 </button>
               ))}
-            </div>
-
-            {/* Founder Card Spotlight */}
-            <div className="p-4 sm:p-5 rounded-2xl bg-[#f0f2fa] border border-[#c5cae9] flex items-center gap-4 shadow-sm">
-              <div className="relative w-16 h-20 sm:w-20 sm:h-24 rounded-xl overflow-hidden border-2 border-[#1a237e] shrink-0 shadow">
-                <Image
-                  src="/images/fami-founder.jpg"
-                  alt="Farzana (Fami) - Founder & Lead Aesthetician"
-                  fill
-                  className="object-cover object-top"
-                />
-              </div>
-              <div className="space-y-1">
-                <div className="inline-block px-2 py-0.5 rounded bg-white text-[#d81b60] text-[10px] font-bold uppercase tracking-wider border border-[#f8bbd0]">
-                  Founder &amp; Master Aesthetician
-                </div>
-                <h4 className="font-heading text-base sm:text-lg font-bold text-[#1a237e] leading-tight">
-                  Farzana (Fami)
-                </h4>
-                <p className="text-xs text-slate-600 leading-snug">
-                  15+ years passionate experience dedicated to bespoke bridal
-                  glam, hair artistry, and clinical aesthetics.
-                </p>
-              </div>
             </div>
 
             {/* Quick Trust Badges */}
