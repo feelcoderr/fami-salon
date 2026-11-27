@@ -17,7 +17,7 @@ const teamPhotos = [
   {
     id: "collaboration",
     label: "Team Collaboration",
-    src: "/images/fami-team-collaboration.jpg",
+    src: "/images/fami-team-purple.jpg",
     alt: "Fami Hair and Beauty Salon specialists smiling and collaborating together",
     caption: "Our caring team of stylists and therapists working in harmony",
   },
@@ -26,13 +26,12 @@ const teamPhotos = [
     label: "Salon in Action",
     src: "/images/fami-salon-action.jpg",
     alt: "Fami Hair and Beauty Salon specialists styling a client's hair",
-    caption:
-      "Hands-on hair artistry and personalised care inside our salon",
+    caption: "Hands-on hair artistry and personalised care inside our salon",
   },
   {
     id: "specialists",
     label: "Official Specialists",
-    src: "/images/fami-team-purple.jpg",
+    src: "/images/fami-team-collaboration.jpg",
     alt: "Fami Hair & Beauty Salon certified specialist team in uniform",
     caption:
       "Fully qualified experts in hair, makeup, henna & advanced aesthetics",
@@ -94,7 +93,7 @@ export default function Introduction() {
           <div className="lg:col-span-5 space-y-6">
             {/* Interactive Photo Frame */}
             <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-slate-50 group">
-              <div className="relative aspect-[4/3] w-full">
+              <div className="relative aspect-[4/4] w-full">
                 <Image
                   src={teamPhotos[activePhoto].src}
                   alt={teamPhotos[activePhoto].alt}
@@ -297,7 +296,7 @@ export default function Introduction() {
                       <CheckCircle2 className="w-4 h-4 text-[#d81b60] shrink-0" />
                       <span>{treatment.name}</span>
                     </div>
-                  )
+                  ),
                 )}
               </div>
             </div>
