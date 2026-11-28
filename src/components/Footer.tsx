@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Phone, Mail, MapPin, Clock, Star, CheckCircle2 } from "lucide-react";
+import { INSTAGRAM_URL, InstagramIcon } from "@/components/InstagramIcon";
 
 export default function Footer() {
   const currentYear = 2026;
@@ -73,6 +74,23 @@ export default function Footer() {
                   </span>
                 </div>
               </div>
+            </div>
+
+            {/* Social Media */}
+            <div className="pt-1">
+              <p className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">
+                Social Media
+              </p>
+              <a
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow Fami Hair & Beauty Salon on Instagram"
+                className="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-white/10 hover:bg-[#d81b60] text-white border border-white/15 hover:border-[#d81b60] text-xs font-semibold transition-all cursor-pointer"
+              >
+                <InstagramIcon className="w-4 h-4 text-pink-300 shrink-0" />
+                <span>@famihairandbeautysalon</span>
+              </a>
             </div>
           </div>
 

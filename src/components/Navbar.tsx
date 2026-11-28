@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Menu, X, Phone, Clock, Calendar, ChevronDown } from "lucide-react";
+import { INSTAGRAM_URL, InstagramIcon } from "@/components/InstagramIcon";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -46,13 +47,26 @@ export default function Navbar() {
             </span>
             <span className="sm:hidden">Mon – Sat: 10:00 AM – 7:00 PM</span>
           </div>
-          <a
-            href="tel:+442085181688"
-            className="flex items-center gap-2 font-medium hover:text-pink-200 transition-colors cursor-pointer"
-          >
-            <Phone className="w-3.5 h-3.5 text-pink-300" />
-            <span>Call: +44 020 85181688</span>
-          </a>
+          <div className="flex items-center gap-4">
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow Fami Hair & Beauty Salon on Instagram"
+              className="flex items-center gap-1.5 font-medium hover:text-pink-200 transition-colors cursor-pointer"
+            >
+              <InstagramIcon className="w-3.5 h-3.5 text-pink-300" />
+              <span className="hidden md:inline">Instagram</span>
+            </a>
+            <span className="text-white/25 hidden md:inline">|</span>
+            <a
+              href="tel:+442085181688"
+              className="flex items-center gap-2 font-medium hover:text-pink-200 transition-colors cursor-pointer"
+            >
+              <Phone className="w-3.5 h-3.5 text-pink-300" />
+              <span>Call: +44 020 85181688</span>
+            </a>
+          </div>
         </div>
       </div>
 

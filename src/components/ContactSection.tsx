@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { MapPin, Phone, Mail, Clock, Send, MessageCircle, Calendar, CheckCircle2 } from "lucide-react";
+import { INSTAGRAM_URL, InstagramIcon } from "@/components/InstagramIcon";
 
 export default function ContactSection() {
   const [submitted, setSubmitted] = useState(false);
@@ -118,6 +119,23 @@ export default function ContactSection() {
                       <br />
                       <span className="text-[#d81b60] font-semibold">Sunday: Closed</span>
                     </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-3.5">
+                  <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-[#fdf2f6] text-[#d81b60] shrink-0 mt-0.5 border border-[#f8bbd0]">
+                    <InstagramIcon className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-slate-900">Instagram</h4>
+                    <a
+                      href={INSTAGRAM_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-slate-600 hover:text-[#d81b60] font-medium text-xs sm:text-sm mt-0.5 block transition-colors cursor-pointer"
+                    >
+                      @famihairandbeautysalon
+                    </a>
                   </div>
                 </div>
               </div>

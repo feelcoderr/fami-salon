@@ -16,6 +16,7 @@ import {
   Sparkles,
   ShieldCheck,
 } from "lucide-react";
+import { INSTAGRAM_URL, InstagramIcon } from "@/components/InstagramIcon";
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -124,6 +125,24 @@ export default function ContactPage() {
                         <p><strong className="text-slate-800">Monday – Saturday:</strong> 10:00 AM – 7:00 PM</p>
                         <p><strong className="text-[#d81b60] font-semibold">Sunday:</strong> Closed</p>
                       </div>
+                    </div>
+                  </div>
+
+                  <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-start gap-4">
+                    <div className="w-10 h-10 rounded-xl bg-[#fdf2f6] text-[#d81b60] flex items-center justify-center shrink-0 border border-[#f8bbd0]">
+                      <InstagramIcon className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <h4 className="font-bold text-slate-900 text-sm">Follow Us on Social</h4>
+                      <p className="text-xs text-slate-500 mt-0.5">Latest transformations, bridal looks &amp; salon updates</p>
+                      <a
+                        href={INSTAGRAM_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-xs sm:text-sm font-bold text-[#d81b60] hover:text-[#1a237e] transition-colors mt-1 inline-block"
+                      >
+                        @famihairandbeautysalon
+                      </a>
                     </div>
                   </div>
                 </div>
