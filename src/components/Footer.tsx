@@ -129,6 +129,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/our-work"
+                  className="hover:text-pink-300 transition-colors cursor-pointer"
+                >
+                  Our Work
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/contact"
                   className="hover:text-pink-300 transition-colors cursor-pointer"
                 >

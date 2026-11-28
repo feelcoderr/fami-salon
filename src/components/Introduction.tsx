@@ -31,7 +31,7 @@ const teamPhotos = [
   {
     id: "specialists",
     label: "Official Specialists",
-    src: "/images/fami-founder-specialist.jpg",
+    src: "/images/fami-founder-specialist-white.jpg",
     alt: "Fami Hair & Beauty Salon founder and certified specialist",
     caption:
       "Dedicated leadership and certified specialists in hair, makeup & aesthetics",
