@@ -3,9 +3,12 @@
 import { useState } from "react";
 import { MapPin, Phone, Mail, Clock, Send, MessageCircle, Calendar, CheckCircle2 } from "lucide-react";
 import { INSTAGRAM_URL, InstagramIcon } from "@/components/InstagramIcon";
+import { submitContactForm } from "@/lib/submitContactForm";
 
 export default function ContactSection() {
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [errorMessage, setErrorMessage] = useState("");
   const [formData, setFormData] = useState({
     name: "",
     phone: "",
@@ -31,8 +34,28 @@ export default function ContactSection() {
     "General Consultation",
   ];
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setErrorMessage("");
+    setSubmitting(true);
+
+    const result = await submitContactForm({
+      name: formData.name,
+      phone: formData.phone,
+      email: formData.email,
+      service: formData.service,
+      date: formData.date,
+      timeSlot: formData.timeSlot,
+      message: formData.message,
+      source: "Home Page Contact Form",
+    });
+
+    setSubmitting(false);
+    if (!result.ok) {
+      setErrorMessage(result.error || "Unable to send request.");
+      return;
+    }
+
     setSubmitted(true);
   };
 
@@ -296,12 +319,19 @@ export default function ContactSection() {
                   />
                 </div>
 
+                {errorMessage && (
+                  <p role="alert" className="text-xs sm:text-sm font-medium text-red-600 bg-red-50 border border-red-200 rounded-lg px-4 py-2.5">
+                    {errorMessage}
+                  </p>
+                )}
+
                 <button
                   type="submit"
-                  className="w-full py-3.5 bg-[#d81b60] hover:bg-[#ad1457] text-white text-sm font-semibold rounded-lg transition-colors cursor-pointer flex items-center justify-center gap-2"
+                  disabled={submitting}
+                  className="w-full py-3.5 bg-[#d81b60] hover:bg-[#ad1457] disabled:opacity-60 disabled:cursor-not-allowed text-white text-sm font-semibold rounded-lg transition-colors cursor-pointer flex items-center justify-center gap-2"
                 >
                   <Send className="w-4 h-4" />
-                  <span>Send Appointment Request</span>
+                  <span>{submitting ? "Sending Request..." : "Send Appointment Request"}</span>
                 </button>
               </form>
             )}

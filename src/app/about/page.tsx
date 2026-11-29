@@ -250,34 +250,42 @@ export default function AboutPage() {
                       sizes="(max-width: 768px) 290px, 290px"
                       className="object-cover object-top"
                     />
-                    <div className="absolute top-3 left-3 w-14 h-14 rounded-full bg-white/95 shadow-md border border-[#c5cae9] p-1">
-                      <div className="relative w-full h-full">
-                        <Image
-                          src="/images/fami-logo.png"
-                          alt="Fami Hair & Beauty Salon Logo"
-                          fill
-                          sizes="56px"
-                          className="object-contain"
-                          unoptimized
-                        />
-                      </div>
-                    </div>
                   </div>
                 </div>
 
                 <div className="md:col-span-7 space-y-5">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#fdf2f6] text-[#d81b60] text-xs font-bold uppercase tracking-wider border border-[#f8bbd0]">
-                    <Award className="w-3.5 h-3.5" />
-                    <span>Founder &amp; Master Aesthetician</span>
-                  </div>
+                  <div className="flex flex-wrap items-start justify-between gap-4">
+                    <div className="space-y-3">
+                      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#fdf2f6] text-[#d81b60] text-xs font-bold uppercase tracking-wider border border-[#f8bbd0]">
+                        <Award className="w-3.5 h-3.5" />
+                        <span>Founder &amp; Master Aesthetician</span>
+                      </div>
 
-                  <div>
-                    <h3 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1a237e]">
-                      Farah Aziz (Fami)
-                    </h3>
-                    <p className="text-xs sm:text-sm font-semibold text-slate-500 mt-1">
-                      15+ Years Industry Experience &bull; Ilford Salon Director
-                    </p>
+                      <div>
+                        <h3 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1a237e]">
+                          Farah Aziz (Fami)
+                        </h3>
+                        <p className="text-xs sm:text-sm font-semibold text-slate-500 mt-1">
+                          15+ Years Industry Experience &bull; Ilford Salon Director
+                        </p>
+                      </div>
+                    </div>
+
+                    <div className="shrink-0 flex flex-col items-center p-2.5 rounded-2xl bg-[#f8f9fc] border border-[#c5cae9] shadow-xs">
+                      <div className="relative w-20 h-20">
+                        <Image
+                          src="/images/about/fami-institute-logo.png"
+                          alt="Fami Hair & Beauty Institute Logo"
+                          fill
+                          sizes="80px"
+                          className="object-contain"
+                          unoptimized
+                        />
+                      </div>
+                      <span className="mt-1 text-[10px] font-bold text-[#1a237e] uppercase tracking-wider text-center">
+                        Fami Institute
+                      </span>
+                    </div>
                   </div>
 
                   <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
