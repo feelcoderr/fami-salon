@@ -250,6 +250,18 @@ export default function AboutPage() {
                       sizes="(max-width: 768px) 290px, 290px"
                       className="object-cover object-top"
                     />
+                    <div className="absolute top-3 left-3 w-14 h-14 rounded-full bg-white/95 shadow-md border border-[#c5cae9] p-1">
+                      <div className="relative w-full h-full">
+                        <Image
+                          src="/images/fami-logo.png"
+                          alt="Fami Hair & Beauty Salon Logo"
+                          fill
+                          sizes="56px"
+                          className="object-contain"
+                          unoptimized
+                        />
+                      </div>
+                    </div>
                   </div>
                 </div>
 

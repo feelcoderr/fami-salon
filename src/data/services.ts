@@ -217,7 +217,7 @@ export const serviceCategories: ServiceCategory[] = [
           {
             name: "Korean Facial (Unisex)",
             duration: "—",
-            price: "On Consultation",
+            price: "£70.00",
           },
         ],
       },
