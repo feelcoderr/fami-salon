@@ -31,8 +31,8 @@ const teamPhotos = [
   {
     id: "specialists",
     label: "Official Specialists",
-    src: "/images/fami-founder-specialist-white.jpg",
-    alt: "Fami Hair & Beauty Salon founder and certified specialist",
+    src: "/images/about/fami-founder-spotlight.jpg",
+    alt: "Farah Aziz (Fami) - Founder and certified specialist at Fami Hair & Beauty Salon",
     caption:
       "Dedicated leadership and certified specialists in hair, makeup & aesthetics",
   },
