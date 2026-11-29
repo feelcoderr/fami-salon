@@ -108,7 +108,9 @@ export default async function ServiceDetailPage({ params }: Props) {
                     alt={category.title}
                     fill
                     sizes="(max-width: 1024px) 100vw, 33vw"
-                    className="object-cover"
+                    className={`object-cover ${
+                      slug === "henna" ? "object-center" : "object-top"
+                    }`}
                     priority
                   />
                   <div className="absolute inset-0 bg-[#0d1242]/40" />

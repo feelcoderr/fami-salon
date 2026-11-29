@@ -28,7 +28,6 @@ const navLinks = [
       },
     ],
   },
-  { label: "Our Work", href: "/our-work" },
   { label: "Contact", href: "/contact" },
 ];
 

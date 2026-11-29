@@ -36,7 +36,9 @@ export default function ServiceCategoryCard({
           alt={title}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover group-hover:scale-105 transition-transform duration-500"
+          className={`${
+            slug === "henna" ? "object-center" : "object-top"
+          } object-cover group-hover:scale-105 transition-transform duration-500`}
         />
         {/* Icon badge */}
         <div className="absolute top-3 left-3 w-10 h-10 rounded-lg bg-white shadow-md flex items-center justify-center border border-slate-200">

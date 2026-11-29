@@ -140,9 +140,9 @@ export const serviceCategories: ServiceCategory[] = [
     title: "Facials & Skin Care",
     shortTitle: "Facials",
     description:
-      "Deep cleansing facials, gold facials, diamond facials, carbon facials, dermaplane, bleach, and full body polishing.",
+      "Deep cleansing facials, Korean facial, gold facials, diamond facials, carbon facials, dermaplane, bleach, and full body polishing.",
     metaDescription:
-      "Professional facial treatments at Fami Salon: deep cleansing, gold, herbal, acne, lifting, skin whitening, diamond, carbon, dermaplaning, bleach, and body polishing.",
+      "Professional facial treatments at Fami Salon: deep cleansing, Korean facial, gold, herbal, acne, lifting, skin whitening, diamond, carbon, dermaplaning, bleach, and body polishing.",
     icon: "Sparkles",
     image: "/images/services/service-facials.jpg",
     tables: [
@@ -214,6 +214,11 @@ export const serviceCategories: ServiceCategory[] = [
             price: "£120.00",
           },
           { name: "Dermaplaning (Unisex)", duration: "1 hr", price: "£65.00" },
+          {
+            name: "Korean Facial (Unisex)",
+            duration: "—",
+            price: "On Consultation",
+          },
         ],
       },
       {

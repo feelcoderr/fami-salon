@@ -12,52 +12,15 @@ import {
   Heart,
   Sparkles,
   ChevronRight,
+  ShieldCheck,
   MapPin,
-  Phone,
-  Mail,
 } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "About Us | Fami Hair & Beauty Salon",
   description:
-    "Learn about Fami Hair & Beauty Salon, our founder Farzana (Fami), certified team, and dedication to personalized hair, makeup, bridal, and advanced aesthetic treatments.",
+    "Learn about Fami Hair & Beauty Salon, our founder Farah Aziz (Fami), certified team, and dedication to personalized hair, makeup, bridal, and advanced aesthetic treatments.",
 };
-
-const teamMembers = [
-  {
-    name: "Farzana (Fami)",
-    role: "Founder & Master Aesthetician",
-    experience: "15+ Years Experience",
-    specialty: "Advanced Aesthetics, PRP, Microdermabrasion & Bridal Glamour",
-    image: "/images/fami-founder.jpg",
-  },
-  {
-    name: "Senior Hair Stylist",
-    role: "Master Hair Artist",
-    experience: "10+ Years Experience",
-    specialty:
-      "Balayage, Precision Cuts, Colour Correction & Keratin Therapies",
-    image:
-      "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600&h=750&fit=crop",
-  },
-  {
-    name: "Bridal & Henna Specialist",
-    role: "Lead Make-Up & Henna Artist",
-    experience: "8+ Years Experience",
-    specialty:
-      "100% Organic Henna Artistry, Airbrush Bridal Glam & Occasion Styling",
-    image:
-      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&h=750&fit=crop",
-  },
-  {
-    name: "Clinical Aesthetician",
-    role: "Skin Health Practitioner",
-    experience: "7+ Years Experience",
-    specialty: "BioRepeel, Hydra Facial, Microneedling & Laser Hair Removal",
-    image:
-      "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=750&fit=crop",
-  },
-];
 
 const salonValues = [
   {
@@ -100,64 +63,75 @@ export default function AboutPage() {
         {/* Section 1: Official Story & Studio Team Visuals */}
         <section className="py-16 sm:py-20 lg:py-24 bg-white border-b border-slate-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-              {/* Left Column: Full Authentic Team Imagery */}
-              <div className="lg:col-span-5 space-y-6">
-                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-slate-200 shadow-lg">
-                                  <Image
-                    src="/images/fami-salon-action.jpg"
-                    alt="Fami Hair and Beauty Salon specialists styling a client's hair"
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+              {/* Left Column: Storefront + Studio Portrait Showcase */}
+              <div className="lg:col-span-5 space-y-5">
+                {/* 4:3 Landscape Storefront Feature */}
+                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-slate-100">
+                  <Image
+                    src="/images/about/fami-storefront.jpg"
+                    alt="Fami Hair and Beauty Salon storefront at 79 Belgrave Rd, Ilford"
                     fill
-                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    sizes="(max-width: 1024px) 100vw, 42vw"
                     className="object-cover"
                     priority
                   />
-                  <div className="absolute bottom-0 inset-x-0 p-3 bg-[#0d1242]/90 text-white text-xs flex justify-between items-center">
-                    <span className="font-medium">
-                      Our caring, qualified salon specialists
+                  <div className="absolute bottom-0 inset-x-0 px-4 py-3 bg-[#0d1242]/90 backdrop-blur-xs text-white text-xs flex justify-between items-center border-t border-white/10">
+                    <span className="font-medium flex items-center gap-1.5">
+                      <MapPin className="w-3.5 h-3.5 text-pink-300 shrink-0" />
+                      <span>79 Belgrave Rd, Ilford</span>
                     </span>
-                    <span className="text-[10px] text-pink-300 font-bold uppercase">
-                      City Centre Studio
+                    <span className="text-[10px] text-pink-300 font-bold uppercase tracking-wider">
+                      Official Salon Studio
                     </span>
                   </div>
                 </div>
 
+                {/* 2:3 Portrait Pair Matching Natural Proportions */}
                 <div className="grid grid-cols-2 gap-4">
-                  <div className="relative aspect-[4/3] rounded-xl overflow-hidden border border-slate-200 shadow-sm">
+                  <div className="relative aspect-[2/3] rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-[#efeae7]">
                     <Image
-                      src="/images/fami-founder-specialist.jpg"
-                      alt="Fami Salon founder Farzana with clinical specialist"
+                      src="/images/about/fami-team-studio.jpg"
+                      alt="Fami Hair and Beauty Salon certified specialist team in purple uniforms"
                       fill
-                      sizes="25vw"
+                      sizes="(max-width: 1024px) 50vw, 20vw"
                       className="object-cover object-top"
                     />
+                    <div className="absolute bottom-0 inset-x-0 px-3 py-2 bg-[#0d1242]/85 text-white text-[11px] font-medium text-center">
+                      Certified Salon Team
+                    </div>
                   </div>
-                  <div className="relative aspect-[4/3] rounded-xl overflow-hidden border border-slate-200 shadow-sm">
+                  <div className="relative aspect-[2/3] rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white">
                     <Image
-                      src="/images/fami-team-purple.jpg"
-                      alt="Fami Hair and Beauty Salon team in purple uniforms"
+                      src="/images/about/fami-specialist-portrait.jpg"
+                      alt="Fami Hair and Beauty Salon lead clinical specialist"
                       fill
-                      sizes="25vw"
+                      sizes="(max-width: 1024px) 50vw, 20vw"
                       className="object-cover object-top"
                     />
+                    <div className="absolute bottom-0 inset-x-0 px-3 py-2 bg-[#0d1242]/85 text-white text-[11px] font-medium text-center">
+                      Senior Specialist
+                    </div>
                   </div>
                 </div>
 
                 {/* Trust Callout */}
-                <div className="p-5 rounded-2xl bg-[#f0f2fa] border border-[#c5cae9] flex items-center justify-between">
+                <div className="p-4 sm:p-5 rounded-2xl bg-[#f0f2fa] border border-[#c5cae9] flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
-                    <Users className="w-8 h-8 text-[#1a237e]" />
+                    <div className="w-10 h-10 rounded-xl bg-white border border-[#c5cae9] flex items-center justify-center shrink-0">
+                      <Users className="w-5 h-5 text-[#1a237e]" />
+                    </div>
                     <div>
-                      <p className="font-bold text-slate-900 text-sm">
+                      <p className="font-bold text-slate-900 text-sm leading-tight">
                         Dedicated Team of 8+
                       </p>
-                      <p className="text-xs text-slate-600">
+                      <p className="text-xs text-slate-600 mt-0.5">
                         Hair, Beauty &amp; Aesthetics Experts
                       </p>
                     </div>
                   </div>
-                  <span className="px-3 py-1 bg-[#1a237e] text-white text-[11px] font-bold rounded-full">
-                    Qualified Specialists
+                  <span className="px-3 py-1 bg-[#1a237e] text-white text-[11px] font-bold rounded-full shrink-0">
+                    VTCT &amp; ITEC
                   </span>
                 </div>
               </div>
@@ -174,21 +148,24 @@ export default function AboutPage() {
                 </h2>
 
                 <div className="space-y-4 text-slate-700 leading-relaxed text-sm sm:text-base">
-                  <p className="text-base sm:text-lg font-semibold text-slate-900">
-                    At{" "}
-                    <span className="text-[#1a237e]">
-                      Fami Hair &amp; Beauty Salon
-                    </span>
-                    , we believe that beauty is more than just appearance it’s
-                    about confidence, self-care, and feeling your very best.
-                  </p>
+                  <div className="p-5 rounded-2xl bg-[#fdf2f6] border border-[#f8bbd0]">
+                    <p className="text-base sm:text-lg font-semibold text-slate-900 leading-relaxed">
+                      At{" "}
+                      <span className="text-[#1a237e] font-bold">
+                        Fami Hair &amp; Beauty Salon
+                      </span>
+                      , we believe that beauty is more than just appearance
+                      it&rsquo;s about confidence, self-care, and feeling your
+                      very best.
+                    </p>
+                  </div>
 
                   <p>
                     We are passionate about providing professional{" "}
                     <strong className="text-slate-900">
                       hair, beauty, make-up, bridal make-up, henna artistry,
-                      eyebrow services, hair removal, rejuvenation, advanced
-                      aesthetic, and PRP treatments
+                      eyebrow services, hair removal, Hydra Facials,
+                      rejuvenation, advanced aesthetic, and PRP treatments
                     </strong>{" "}
                     in a welcoming, relaxing, and comfortable environment. Our
                     aim is to help every client look and feel confident through
@@ -215,7 +192,7 @@ export default function AboutPage() {
                   <div className="p-5 rounded-xl bg-[#f0f2fa] border-l-4 border-[#1a237e] text-slate-900">
                     <p className="italic font-medium text-sm sm:text-base leading-relaxed text-[#0d1242]">
                       &ldquo;We believe every client deserves to feel valued,
-                      listened to, and cared for. That’s why we focus on
+                      listened to, and cared for. That&rsquo;s why we focus on
                       attention to detail, a personal approach, and creating an
                       experience that leaves you feeling refreshed, confident,
                       and radiant.&rdquo;
@@ -224,17 +201,34 @@ export default function AboutPage() {
 
                   <p>
                     At Fami Hair &amp; Beauty Salon, your beauty journey is
-                    important to us. Whether you’re visiting for a fresh new
-                    hairstyle, bridal make-up for your special day, beautiful
-                    occasion make-up, intricate henna designs, perfectly shaped
-                    eyebrows, smooth skin through hair removal, or rejuvenating
-                    aesthetic treatments, we look forward to welcoming you.
+                    important to us. Whether you&rsquo;re visiting for a fresh
+                    new hairstyle, bridal make-up for your special day,
+                    beautiful occasion make-up, intricate henna designs,
+                    perfectly shaped eyebrows, smooth skin through hair removal,
+                    or rejuvenating aesthetic treatments, we look forward to
+                    welcoming you.
                   </p>
 
                   <p className="font-heading text-lg font-bold text-[#d81b60] italic pt-1">
-                    Fami Hair &amp; Beauty Salon Enhancing Your Beauty,
+                    Fami Hair &amp; Beauty Salon — Enhancing Your Beauty,
                     Inspiring Your Confidence.
                   </p>
+                </div>
+
+                <div className="pt-2 flex flex-wrap gap-3">
+                  <Link
+                    href="/services"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-[#1a237e] hover:bg-[#121858] text-white text-xs sm:text-sm font-semibold rounded-lg transition-colors cursor-pointer shadow-sm"
+                  >
+                    <span>Explore Our Treatments</span>
+                    <ChevronRight className="w-4 h-4" />
+                  </Link>
+                  <Link
+                    href="/contact"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-[#fdf2f6] hover:bg-[#fce4ec] text-[#d81b60] text-xs sm:text-sm font-semibold rounded-lg border border-[#f8bbd0] transition-colors cursor-pointer"
+                  >
+                    <span>Book Your Visit</span>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -244,47 +238,69 @@ export default function AboutPage() {
         {/* Section 2: Founder Spotlight Card */}
         <section className="py-16 sm:py-20 bg-[#f8f9fc] border-b border-slate-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="max-w-4xl mx-auto bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-10">
-              <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-                <div className="md:col-span-4 flex justify-center">
-                  <div className="relative w-52 h-72 rounded-2xl overflow-hidden border-4 border-[#1a237e] shadow-lg shrink-0">
+            <div className="max-w-5xl mx-auto bg-white rounded-3xl border border-slate-200 shadow-md p-6 sm:p-10 lg:p-12">
+              <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-center">
+                {/* 2:3 Portrait Frame Matching Natural Image Dimensions */}
+                <div className="md:col-span-5 flex justify-center">
+                  <div className="relative w-full max-w-[290px] aspect-[2/3] rounded-2xl overflow-hidden border-2 border-[#c5cae9] shadow-lg bg-[#efeae7]">
                     <Image
-                      src="/images/fami-founder-specialist.jpg"
-                      alt="Farzana (Fami) - Founder & Master Aesthetician with Fami Salon specialist"
+                      src="/images/about/fami-founder-spotlight.jpg"
+                      alt="Farah Aziz (Fami) - Founder & Master Aesthetician with Fami Salon specialist"
                       fill
-                      sizes="208px"
+                      sizes="(max-width: 768px) 290px, 290px"
                       className="object-cover object-top"
                     />
                   </div>
                 </div>
 
-                <div className="md:col-span-8 space-y-4">
-                  <div className="inline-block px-3 py-1 rounded bg-[#fdf2f6] text-[#d81b60] text-xs font-bold uppercase tracking-wider border border-[#f8bbd0]">
-                    Founder &amp; Master Aesthetician
+                <div className="md:col-span-7 space-y-5">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#fdf2f6] text-[#d81b60] text-xs font-bold uppercase tracking-wider border border-[#f8bbd0]">
+                    <Award className="w-3.5 h-3.5" />
+                    <span>Founder &amp; Master Aesthetician</span>
                   </div>
-                  <h3 className="font-heading text-2xl sm:text-3xl font-bold text-[#1a237e]">
-                    Farzana (Fami)
-                  </h3>
+
+                  <div>
+                    <h3 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1a237e]">
+                      Farah Aziz (Fami)
+                    </h3>
+                    <p className="text-xs sm:text-sm font-semibold text-slate-500 mt-1">
+                      15+ Years Industry Experience &bull; Ilford Salon Director
+                    </p>
+                  </div>
+
                   <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                     With over 15 years of distinguished experience in beauty
-                    therapy and clinical aesthetics, Farzana founded Fami Hair
-                    &amp; Beauty Salon with a singular mission: to blend premium
-                    salon artistry with state-of-the-art non-surgical aesthetics
-                    under one roof.
+                    therapy and clinical aesthetics, Farah Aziz founded Fami
+                    Hair &amp; Beauty Salon with a singular mission: to blend
+                    premium salon artistry with state-of-the-art non-surgical
+                    aesthetics under one roof.
                   </p>
+
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    Farzana personally oversees our advanced skincare,
+                    Farah Aziz personally oversees our advanced skincare,
                     BioRepeel, Hydra Facial protocols, and bespoke bridal hair
                     &amp; makeup artistry to ensure flawless standards and
                     radiant client satisfaction.
                   </p>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                    <div className="flex items-center gap-2.5 p-3 rounded-xl bg-[#f8f9fc] border border-slate-200 text-xs font-semibold text-slate-800">
+                      <ShieldCheck className="w-4 h-4 text-[#1a237e] shrink-0" />
+                      <span>VTCT &amp; ITEC Accredited Studio</span>
+                    </div>
+                    <div className="flex items-center gap-2.5 p-3 rounded-xl bg-[#f8f9fc] border border-slate-200 text-xs font-semibold text-slate-800">
+                      <Sparkles className="w-4 h-4 text-[#d81b60] shrink-0" />
+                      <span>Clinical Aesthetics &amp; Bridal</span>
+                    </div>
+                  </div>
+
                   <div className="pt-2 flex items-center gap-4">
                     <Link
                       href="/contact"
-                      className="inline-flex items-center gap-2 px-6 py-2.5 bg-[#1a237e] hover:bg-[#121858] text-white text-xs font-semibold rounded-lg transition-colors cursor-pointer"
+                      className="inline-flex items-center gap-2 px-6 py-3 bg-[#1a237e] hover:bg-[#121858] text-white text-xs sm:text-sm font-semibold rounded-lg transition-colors cursor-pointer shadow-sm"
                     >
-                      <span>Book Consultation With Farzana</span>
-                      <ChevronRight className="w-3.5 h-3.5" />
+                      <span>Book Consultation With Farah Aziz</span>
+                      <ChevronRight className="w-4 h-4" />
                     </Link>
                   </div>
                 </div>
