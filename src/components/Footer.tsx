@@ -173,10 +173,18 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/services/massages-makeup"
+                  href="/services/massages"
                   className="hover:text-pink-300 transition-colors cursor-pointer"
                 >
-                  Massage &amp; Make-Up
+                  Massages
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/services/makeup"
+                  className="hover:text-pink-300 transition-colors cursor-pointer"
+                >
+                  Bridal &amp; Party Make-Up
                 </Link>
               </li>
               <li>
@@ -225,7 +233,7 @@ export default function Footer() {
                   href="tel:+442085181688"
                   className="hover:text-white transition-colors"
                 >
-                  +44 020 85181688
+                  +44 208 5181 688
                 </a>
               </div>
               <div className="flex items-center gap-2.5">

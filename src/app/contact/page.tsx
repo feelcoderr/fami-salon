@@ -123,7 +123,7 @@ export default function ContactPage() {
                         href="tel:+442085181688"
                         className="text-xs sm:text-sm font-bold text-[#1a237e] hover:text-[#d81b60] transition-colors mt-1 inline-block"
                       >
-                        +44 020 85181688
+                        +44 208 5181 688
                       </a>
                     </div>
                   </div>

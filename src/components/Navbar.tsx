@@ -18,7 +18,8 @@ const navLinks = [
       { label: "Nails", href: "/services/nails" },
       { label: "Threading & Waxing", href: "/services/threading-waxing" },
       { label: "Lashes & Brows", href: "/services/eyelash-extensions" },
-      { label: "Massage & Makeup", href: "/services/massages-makeup" },
+      { label: "Massages", href: "/services/massages" },
+      { label: "Make-Up", href: "/services/makeup" },
       { label: "Henna Artistry", href: "/services/henna" },
       { label: "Laser Hair Removal", href: "/services/laser-hair-removal" },
       { label: "Microneedling & PRP", href: "/services/microneedling-prp" },
@@ -64,7 +65,7 @@ export default function Navbar() {
               className="flex items-center gap-2 font-medium hover:text-pink-200 transition-colors cursor-pointer"
             >
               <Phone className="w-3.5 h-3.5 text-pink-300" />
-              <span>Call: +44 020 85181688</span>
+              <span>Call: +44 208 5181 688</span>
             </a>
           </div>
         </div>

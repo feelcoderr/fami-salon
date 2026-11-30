@@ -20,7 +20,7 @@ const popularPackages = [
     category: "Make-Up & Hair",
     price: "From £250.00",
     description: "Bespoke bridal hair styling, camera-proof make-up, luxury lashes, and pre-wedding bridal trial consultation.",
-    link: "/services/massages-makeup",
+    link: "/services/makeup",
   },
   {
     title: "BioRepeel Face & Neck (4 Sessions)",
@@ -65,7 +65,7 @@ export default function ServicesPage() {
             <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#fdf2f6] border border-[#f8bbd0] text-xs font-bold text-[#d81b60] uppercase tracking-wider mb-3">
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>10 Treatment Categories</span>
+                <span>11 Treatment Categories</span>
               </div>
               <h2 className="font-heading text-3xl sm:text-4xl font-bold text-[#1a237e] tracking-tight">
                 Browse By Treatment Category

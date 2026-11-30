@@ -568,16 +568,16 @@ export const serviceCategories: ServiceCategory[] = [
   },
 
   // ─────────────────────────────────────────────────────
-  // 6. MASSAGES & MAKE-UP
+  // 6. MASSAGES
   // ─────────────────────────────────────────────────────
   {
-    slug: "massages-makeup",
-    title: "Massages & Make-Up",
-    shortTitle: "Massage & Makeup",
+    slug: "massages",
+    title: "Massages",
+    shortTitle: "Massages",
     description:
-      "Full body massage, hot stone, aromatherapy, deep tissue, Indian head massage, and professional bridal and party make-up.",
+      "Full body massage, hot stone, aromatherapy, warm bamboo, dry cupping, lymphatic drainage, deep tissue, and Indian head massage.",
     metaDescription:
-      "Massage and make-up services at Fami Salon: full body, hot stone, aromatherapy, bamboo, cupping, lymphatic drainage, deep tissue massage, party and bridal makeup.",
+      "Massage therapies at Fami Salon: full body, hot stone, aromatherapy, warm bamboo, cupping, lymphatic drainage, deep tissue, and Indian head massage.",
     icon: "Heart",
     image: "/images/services/service-massages.jpg",
     tables: [
@@ -634,6 +634,23 @@ export const serviceCategories: ServiceCategory[] = [
           { name: "Deep Tissue Massage", duration: "—", price: "£65.00" },
         ],
       },
+    ],
+  },
+
+  // ─────────────────────────────────────────────────────
+  // 7. MAKE-UP
+  // ─────────────────────────────────────────────────────
+  {
+    slug: "makeup",
+    title: "Make-Up",
+    shortTitle: "Make-Up",
+    description:
+      "Professional party make-up, evening glamour, bespoke bridal make-up, and occasion hair & make-up packages.",
+    metaDescription:
+      "Make-up services at Fami Salon: party makeup, evening party makeup, bespoke bridal makeup, and party makeup with hairstyle.",
+    icon: "Palette",
+    image: "/images/services/service-makeup.jpg",
+    tables: [
       {
         title: "Make-Up",
         items: [

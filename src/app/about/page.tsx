@@ -266,7 +266,7 @@ export default function AboutPage() {
                           Farah Aziz (Fami)
                         </h3>
                         <p className="text-xs sm:text-sm font-semibold text-slate-500 mt-1">
-                          15+ Years Industry Experience &bull; Ilford Salon Director
+                          25+ Years Industry Experience &bull; Ilford Salon Director
                         </p>
                       </div>
                     </div>
@@ -289,7 +289,7 @@ export default function AboutPage() {
                   </div>
 
                   <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                    With over 15 years of distinguished experience in beauty
+                    With over 25 years of distinguished experience in beauty
                     therapy and clinical aesthetics, Farah Aziz founded Fami
                     Hair &amp; Beauty Salon with a singular mission: to blend
                     premium salon artistry with state-of-the-art non-surgical

@@ -58,7 +58,7 @@ const workItems: WorkItem[] = [
     alt: "Fami specialist applying bespoke occasion and bridal make-up in the salon studio",
     description:
       "Flawless complexion blending, soft-glam artistry, and tailored colour matching for weddings and special events.",
-    serviceHref: "/services/massages-makeup",
+    serviceHref: "/services/makeup",
     serviceLabel: "Make-Up & Bridal",
     objectPosition: "top",
   },

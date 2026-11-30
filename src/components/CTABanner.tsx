@@ -47,7 +47,7 @@ export default function CTABanner() {
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-white hover:bg-slate-100 text-[#1a237e] font-semibold text-sm rounded-lg transition-colors cursor-pointer"
           >
             <Phone className="w-4 h-4" />
-            <span>Call +44 020 85181688</span>
+            <span>Call +44 208 5181 688</span>
           </a>
         </div>
       </div>

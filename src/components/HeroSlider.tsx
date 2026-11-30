@@ -6,12 +6,12 @@ import { ChevronLeft, ChevronRight, Calendar, ArrowRight, Sparkles } from "lucid
 
 const slides = [
   {
-    src: "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600&h=800&fit=crop",
-    alt: "Professional hair care and styling at Fami Hair & Beauty Salon",
-    badge: "Expert Hair Care & Restyling",
+    src: "/images/hero-store-banner.jpg",
+    alt: "Fami Hair & Beauty Salon storefront at 79 Belgrave Rd, Ilford",
+    badge: "79 Belgrave Rd, Ilford • Welcome to Fami",
     headline: "Enhancing Your Beauty, Inspiring Your Confidence",
     subtext:
-      "Precision cuts, luxury colour, and deep rejuvenation therapies tailored to your unique personal style.",
+      "Visit our Ilford studio for luxury hair, bridal make-up, organic henna, facials, laser treatments, and clinical aesthetics.",
   },
   {
     src: "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1600&h=800&fit=crop",
@@ -81,7 +81,7 @@ export default function HeroSlider() {
       />
 
       {/* Solid High-Contrast Dark Tint Overlay */}
-      <div className="absolute inset-0 bg-slate-950/60" />
+      <div className="absolute inset-0 bg-slate-950/55" />
 
       {/* Content Container (Open, Clean & Spacious) */}
       <div className="absolute inset-0 flex items-center justify-center p-4 sm:p-6 z-10">

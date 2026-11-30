@@ -111,7 +111,7 @@ export default function ContactSection() {
                       href="tel:+442085181688"
                       className="text-slate-600 hover:text-[#1a237e] font-medium text-xs sm:text-sm mt-0.5 block transition-colors cursor-pointer"
                     >
-                      +44 020 85181688
+                      +44 208 5181 688
                     </a>
                   </div>
                 </div>

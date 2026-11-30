@@ -25,7 +25,7 @@ export async function submitContactForm(
     if (!res.ok) {
       return {
         ok: false,
-        error: data.error || "Something went wrong. Please try again or call +44 020 85181688.",
+        error: data.error || "Something went wrong. Please try again or call +44 208 5181 688.",
       };
     }
 
@@ -33,7 +33,7 @@ export async function submitContactForm(
   } catch {
     return {
       ok: false,
-      error: "Network error while sending your request. Please call +44 020 85181688.",
+      error: "Network error while sending your request. Please call +44 208 5181 688.",
     };
   }
 }
